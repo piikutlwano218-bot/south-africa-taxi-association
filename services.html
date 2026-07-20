@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ==========================================
+         South African Taxi Association
+         Services Page
+    =========================================== -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Training & Registration | South African Taxi Association</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js"></script>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <h1>South African Taxi Association (SATA)</h1>
+
+        <p>Professional Taxi Driver Training & Registration</p>
+
+    </header>
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="services.html">Training & Registration</a>
+
+        <a href="routes.html">Free State Routes</a>
+
+        <a href="contact.html">Contact Us</a>
+
+    </nav>
+
+    <!-- ================= MOVING TEXT ================= -->
+
+    <marquee bgcolor="gold" scrollamount="5">
+
+        REGISTER TODAY TO START YOUR PROFESSIONAL TAXI DRIVING CAREER!
+
+    </marquee>
+
+    <!-- ================= SERVICES ================= -->
+
+    <section class="container">
+
+        <h2>Our Training Services</h2>
+
+        <img src="https://img.autotrader.co.za/46152596"
+             alt="Taxi Driver Training"
+             width="60%">
+
+        <p>
+
+            SATA offers practical and classroom-based training for
+            individuals who want to become professional taxi drivers.
+            Our courses equip learners with the skills required to
+            operate safely and professionally within South Africa's
+            public transport sector.
+
+        </p>
+
+        <h3>Training Programmes</h3>
+
+        <ul>
+
+            <li>Professional Taxi Driver Training</li>
+
+            <li>Road Safety and Traffic Regulations</li>
+
+            <li>Defensive Driving Techniques</li>
+
+            <li>Customer Service Excellence</li>
+
+            <li>Vehicle Inspection Procedures</li>
+
+            <li>Passenger Safety</li>
+
+            <li>First Aid Awareness</li>
+
+            <li>Regional Route Orientation</li>
+
+            <li>Professional Driving Permit (PrDP) Guidance</li>
+
+            <li>Business Ethics for Taxi Drivers</li>
+
+        </ul>
+
+    </section>
+
+    <!-- ================= REQUIREMENTS ================= -->
+
+    <section class="container">
+
+        <h2>Minimum Registration Requirements</h2>
+
+        <table>
+
+            <tr>
+                <th>Requirement</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>South African ID</td>
+                <td>Required</td>
+            </tr>
+
+            <tr>
+                <td>Valid Driver's Licence</td>
+                <td>Required</td>
+            </tr>
+
+            <tr>
+                <td>Professional Driving Permit (PrDP)</td>
+                <td>Recommended</td>
+            </tr>
+
+            <tr>
+                <td>Medical Fitness</td>
+                <td>Required</td>
+            </tr>
+
+            <tr>
+                <td>Proof of Residence</td>
+                <td>Required</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!-- ================= REGISTRATION FORM ================= -->
+
+    <section class="container">
+
+        <h2>New Driver Registration</h2>
+
+        <form onsubmit="return validateForm()">
+
+            <label>Full Name</label>
+
+            <input
+                type="text"
+                id="fullname"
+                placeholder="Enter Full Name"
+                required>
+
+            <label>South African ID Number</label>
+
+            <input
+                type="text"
+                id="idnumber"
+                placeholder="Enter ID Number"
+                required>
+
+            <label>Phone Number</label>
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter Phone Number"
+                required>
+
+            <label>Email Address</label>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter Email Address"
+                required>
+
+            <label>Gender</label>
+
+            <select required>
+
+                <option value="">Select Gender</option>
+
+                <option>Male</option>
+
+                <option>Female</option>
+
+            </select>
+
+            <label>Province</label>
+
+            <select required>
+
+                <option value="">Select Province</option>
+
+                <option>Free State</option>
+
+                <option>Gauteng</option>
+
+                <option>KwaZulu-Natal</option>
+
+                <option>Eastern Cape</option>
+
+                <option>Western Cape</option>
+
+                <option>Limpopo</option>
+
+                <option>Mpumalanga</option>
+
+                <option>North West</option>
+
+                <option>Northern Cape</option>
+
+            </select>
+
+            <label>Preferred Taxi Association</label>
+
+            <input
+                type="text"
+                placeholder="Enter Association Name">
+
+            <label>Driving Experience</label>
+
+            <select>
+
+                <option>No Experience</option>
+
+                <option>1 - 2 Years</option>
+
+                <option>3 - 5 Years</option>
+
+                <option>More than 5 Years</option>
+
+            </select>
+
+            <label>Why do you want to become a Taxi Driver?</label>
+
+            <textarea
+                rows="5"
+                placeholder="Write your motivation here..."></textarea>
+
+            <br><br>
+
+            <input
+                type="submit"
+                value="Register">
+
+            <input
+                type="reset"
+                value="Clear Form">
+
+        </form>
+
+    </section>
+
+    <!-- ================= BENEFITS ================= -->
+
+    <section class="container">
+
+        <h2>Benefits of Joining SATA</h2>
+
+        <ol>
+
+            <li>Professional driver training.</li>
+
+            <li>Improved road safety knowledge.</li>
+
+            <li>Customer service skills.</li>
+
+            <li>Career development opportunities.</li>
+
+            <li>Route orientation across the Free State.</li>
+
+            <li>Support with registration requirements.</li>
+
+            <li>Networking with taxi associations.</li>
+
+            <li>Better employment opportunities.</li>
+
+        </ol>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+
+            © <span id="year"></span> South African Taxi Association (SATA)
+
+        </p>
+
+        <p>
+
+            Professional Taxi Driver Training • Safer Roads • Better Service
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

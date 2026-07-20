@@ -1,0 +1,282 @@
+/*==========================================
+  South African Taxi Association Website
+  style.css
+  Author: KUTLWANO PII
+==========================================*/
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/*Body*/
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+header{
+    background:#006400;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* Navigation */
+nav{
+    background:#222;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+/* Moving Text */
+marquee{
+    background:gold;
+    color:black;
+    padding:10px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* Hero Section */
+.hero{
+    text-align:center;
+    padding:20px;
+}
+
+.hero img{
+    width:100%;
+    max-height:450px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.hero h2{
+    color:#006400;
+    margin-top:20px;
+    font-size:34px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-top:15px;
+}
+
+/* Main Content */
+.container{
+    width:90%;
+    margin:auto;
+    padding:30px;
+}
+
+/* Headings */
+h2{
+    color:#006400;
+    margin-bottom:15px;
+}
+
+h3{
+    color:#006400;
+    margin-bottom:10px;
+}
+
+/* Paragraph */
+p{
+    margin-bottom:15px;
+}
+
+/* Lists */
+ul{
+    margin-left:30px;
+    margin-bottom:20px;
+}
+
+ol{
+    margin-left:30px;
+    margin-bottom:20px;
+}
+
+li{
+    padding:8px;
+}
+
+/* Images */
+img{
+    max-width:100%;
+    border-radius:10px;
+    margin-top:10px;
+    margin-bottom:20px;
+}
+
+/* Gallery */
+.gallery{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+.gallery img{
+    width:30%;
+    border:3px solid #006400;
+    transition:0.4s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+    border-color:gold;
+}
+
+/* Tables */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+
+table, th, td{
+    border:2px solid #444;
+}
+
+th{
+    background:#006400;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    background:white;
+}
+
+tr:nth-child(even){
+    background:#eeeeee;
+}
+
+/* Forms */
+form{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+label{
+    font-weight:bold;
+}
+
+input[type=text],
+input[type=email],
+input[type=tel],
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+textarea{
+    resize:vertical;
+}
+
+/* Buttons */
+input[type=submit],
+input[type=reset],
+button{
+    background:#006400;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+    margin-right:10px;
+}
+
+input[type=submit]:hover,
+input[type=reset]:hover,
+button:hover{
+    background:gold;
+    color:black;
+}
+
+/* Hyperlinks */
+a{
+    color:#006400;
+}
+
+a:hover{
+    color:red;
+}
+
+/* Horizontal Line */
+hr{
+    margin:30px 0;
+    border:1px solid #cccccc;
+}
+
+/* Footer */
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+/* Responsive Design */
+@media screen and (max-width:768px){
+
+    header h1{
+        font-size:28px;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    .gallery img{
+        width:100%;
+        margin-bottom:20px;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+    .container{
+        width:95%;
+    }
+
+}

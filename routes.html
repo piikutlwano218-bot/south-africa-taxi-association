@@ -1,0 +1,305 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!--=========================================
+        South African Taxi Association (SATA)
+        Free State Taxi Routes
+    ==========================================-->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free State Taxi Routes | South African Taxi Association</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js"></script>
+
+</head>
+
+<body>
+
+    <!--================ HEADER ================-->
+
+    <header>
+
+        <h1>South African Taxi Association (SATA)</h1>
+
+        <p>Free State Regional Taxi Routes</p>
+
+    </header>
+
+    <!--================ NAVIGATION ================-->
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="services.html">Training & Registration</a>
+
+        <a href="routes.html">Free State Routes</a>
+
+        <a href="contact.html">Contact Us</a>
+
+    </nav>
+
+    <!--================ MOVING TEXT ================-->
+
+    <marquee bgcolor="gold" scrollamount="5">
+
+        FREE STATE TAXI ROUTES • SAFE TRAVEL • PROFESSIONAL DRIVERS • SERVING OUR COMMUNITIES
+
+    </marquee>
+
+    <!--================ INTRODUCTION ================-->
+
+    <section class="container">
+
+        <h2>Free State Taxi Routes</h2>
+
+        <img src="https://img.autotrader.co.za/47998703"
+             alt="Free State Taxi Route"
+             width="100%">
+
+        <p>
+
+            The South African Taxi Association provides route
+            orientation for new taxi drivers operating within
+            the Free State Province. These are some of the
+            commonly used regional taxi routes.
+
+        </p>
+
+    </section>
+
+    <!--================ ROUTES TABLE ================-->
+
+    <section class="container">
+
+        <h2>Regional Taxi Routes</h2>
+
+        <table>
+
+            <tr>
+
+                <th>Region</th>
+
+                <th>Main Route</th>
+
+                <th>Approx. Distance</th>
+
+            </tr>
+
+            <tr onclick="routeInfo('Bloemfontein - Botshabelo')">
+
+                <td>Bloemfontein</td>
+
+                <td>Bloemfontein → Botshabelo</td>
+
+                <td>55 km</td>
+
+            </tr>
+
+            <tr onclick="routeInfo('Bloemfontein - Thaba Nchu')">
+
+                <td>Bloemfontein</td>
+
+                <td>Bloemfontein → Thaba Nchu</td>
+
+                <td>68 km</td>
+
+            </tr>
+
+            <tr onclick="routeInfo('Welkom - Virginia')">
+
+                <td>Welkom</td>
+
+                <td>Welkom → Virginia</td>
+
+                <td>18 km</td>
+
+            </tr>
+
+            <tr onclick="routeInfo('Welkom - Odendaalsrus')">
+
+                <td>Welkom</td>
+
+                <td>Welkom → Odendaalsrus</td>
+
+                <td>25 km</td>
+
+            </tr>
+
+            <tr onclick="routeInfo('Bethlehem - Harrismith')">
+
+                <td>Bethlehem</td>
+
+                <td>Bethlehem → Harrismith</td>
+
+                <td>89 km</td>
+
+            </tr>
+
+            <tr onclick="routeInfo('Kroonstad - Steynsrus')">
+
+                <td>Kroonstad</td>
+
+                <td>Kroonstad → Steynsrus</td>
+
+                <td>38 km</td>
+
+            </tr>
+
+            <tr onclick="routeInfo('Sasolburg - Parys')">
+
+                <td>Sasolburg</td>
+
+                <td>Sasolburg → Parys</td>
+
+                <td>48 km</td>
+
+            </tr>
+
+            <tr onclick="routeInfo('Phuthaditjhaba - QwaQwa')">
+
+                <td>Phuthaditjhaba</td>
+
+                <td>Phuthaditjhaba → QwaQwa</td>
+
+                <td>20 km</td>
+
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!--================ IMAGE GALLERY ================-->
+
+    <section class="container">
+
+        <h2>Taxi Gallery</h2>
+
+        <div class="gallery">
+
+            <img src="images/taxi1.jpg"
+                 alt="South African Taxi"
+                 onmouseover="imageMessage()">
+
+            <img src="images/taxi2.jpg"
+                 alt="Taxi Driver Training"
+                 onmouseover="imageMessage()">
+
+            <img src="images/taxi3.jpg"
+                 alt="Taxi Rank"
+                 onmouseover="imageMessage()">
+
+            <img src="images/taxi4.jpg"
+                 alt="Taxi Association Meeting"
+                 onmouseover="imageMessage()">
+
+            <img src="images/taxi5.jpg"
+                 alt="Taxi Route"
+                 onmouseover="imageMessage()">
+
+            <img src="images/taxi6.jpg"
+                 alt="Professional Taxi Driver"
+                 onmouseover="imageMessage()">
+
+        </div>
+
+    </section>
+
+    <!--================ IMPORTANT INFORMATION ================-->
+
+    <section class="container">
+
+        <h2>Driver Responsibilities</h2>
+
+        <ul>
+
+            <li>Obey all South African road traffic laws.</li>
+
+            <li>Treat passengers with respect.</li>
+
+            <li>Keep the taxi clean and roadworthy.</li>
+
+            <li>Wear your driver's identification.</li>
+
+            <li>Drive responsibly and avoid speeding.</li>
+
+            <li>Follow approved taxi routes.</li>
+
+            <li>Report emergencies immediately.</li>
+
+        </ul>
+
+    </section>
+
+    <!--================ QUICK LINKS ================-->
+
+    <section class="container">
+
+        <h2>Useful Links</h2>
+
+        <ol>
+
+            <li><a href="services.html">Register as a Taxi Driver</a></li>
+
+            <li><a href="about.html">Learn About SATA</a></li>
+
+            <li><a href="contact.html">Contact SATA</a></li>
+
+            <li><a href="index.html">Return Home</a></li>
+
+        </ol>
+
+    </section>
+
+    <!--================ DATE & TIME ================-->
+
+    <section class="container">
+
+        <h2>Website Information</h2>
+
+        <p id="date"></p>
+
+        <p id="time"></p>
+
+        <button onclick="showDate()">
+            Show Today's Date
+        </button>
+
+        <button onclick="topPage()">
+            Back to Top
+        </button>
+
+    </section>
+
+    <!--================ FOOTER ================-->
+
+    <footer>
+
+        <p>
+
+            © <span id="year"></span>
+            South African Taxi Association (SATA)
+
+        </p>
+
+        <p>
+
+            Safe Drivers • Reliable Transport • Better Communities
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
+```

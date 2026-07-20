@@ -1,0 +1,287 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!--=========================================
+        South African Taxi Association (SATA)
+        Contact Us Page
+    ==========================================-->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | South African Taxi Association</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="js/script.js"></script>
+
+</head>
+
+<body>
+
+    <!--================ HEADER ================-->
+
+    <header>
+
+        <h1>South African Taxi Association (SATA)</h1>
+
+        <p>Contact Our Team</p>
+
+    </header>
+
+    <!--================ NAVIGATION ================-->
+
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="services.html">Training & Registration</a>
+
+        <a href="routes.html">Free State Routes</a>
+
+        <a href="contact.html">Contact Us</a>
+
+    </nav>
+
+    <!--================ MOVING TEXT ================-->
+
+    <marquee bgcolor="gold" scrollamount="5">
+
+        CONTACT SATA TODAY • PROFESSIONAL DRIVER TRAINING • SAFE TRANSPORT • BETTER COMMUNITIES
+
+    </marquee>
+
+    <!--================ CONTACT INFORMATION ================-->
+
+    <section class="container">
+
+        <h2>Contact Information</h2>
+
+        <img src="https://th.bing.com/th/id/OIP.KAYrN73PdW41J5S6jOauxQAAAA?w=146&h=150&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+             alt="SATA Office"
+             width="30%">
+
+        <p>
+            We are available to assist aspiring taxi drivers,
+            taxi associations, and members of the public with
+            training, registration, and route information.
+        </p>
+
+        <table>
+
+            <tr>
+                <th>Department</th>
+                <th>Contact Details</th>
+            </tr>
+
+            <tr>
+                <td>Telephone</td>
+                <td>051 000 1234</td>
+            </tr>
+
+            <tr>
+                <td>Mobile</td>
+                <td>076 591 1621</td>
+            </tr>
+
+            <tr>
+                <td>Email</td>
+                <td>info@sata.co.za</td>
+            </tr>
+
+            <tr>
+                <td>Training Department</td>
+                <td>training@sata.co.za</td>
+            </tr>
+
+            <tr>
+                <td>Address</td>
+                <td>
+                    123 Nelson Mandela Drive<br>
+                    Bloemfontein<br>
+                    Free State<br>
+                    9301
+                </td>
+            </tr>
+
+        </table>
+
+    </section>
+
+    <!--================ CONTACT FORM ================-->
+
+    <section class="container">
+
+        <h2>Send Us a Message</h2>
+
+        <form onsubmit="return contactForm()">
+
+            <label>Full Name</label>
+
+            <input
+                type="text"
+                id="contactName"
+                placeholder="Enter your full name"
+                required>
+
+            <label>Email Address</label>
+
+            <input
+                type="email"
+                id="contactEmail"
+                placeholder="Enter your email address"
+                required>
+
+            <label>Phone Number</label>
+
+            <input
+                type="tel"
+                placeholder="Enter your phone number">
+
+            <label>Subject</label>
+
+            <input
+                type="text"
+                placeholder="Enter subject">
+
+            <label>Message</label>
+
+            <textarea
+                id="message"
+                rows="6"
+                placeholder="Type your message here..."
+                required></textarea>
+
+            <br><br>
+
+            <input
+                type="submit"
+                value="Send Message">
+
+            <input
+                type="reset"
+                value="Clear Form">
+
+        </form>
+
+    </section>
+
+    <!--================ OFFICE HOURS ================-->
+
+    <section class="container">
+
+        <h2>Office Hours</h2>
+
+        <ul>
+
+            <li>Monday – Friday: 08:00 – 17:00</li>
+
+            <li>Saturday: 08:00 – 13:00</li>
+
+            <li>Sunday: Closed</li>
+
+            <li>Public Holidays: Closed</li>
+
+        </ul>
+
+    </section>
+
+    <!--================ USEFUL LINKS ================-->
+
+    <section class="container">
+
+        <h2>Useful Links</h2>
+
+        <ol>
+
+            <li>
+                <a href="https://www.transport.gov.za" target="_blank">
+                    Department of Transport
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.arrivealive.co.za" target="_blank">
+                    Arrive Alive South Africa
+                </a>
+            </li>
+
+            <li>
+                <a href="services.html">
+                    Taxi Driver Registration
+                </a>
+            </li>
+
+            <li>
+                <a href="routes.html">
+                    Free State Taxi Routes
+                </a>
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!--================ MAP SECTION ================-->
+
+    <section class="container">
+
+        <h2>Find Us</h2>
+
+        <p>
+
+            <a href="https://maps.google.com" target="_blank">
+
+                Click here to view our location on Google Maps
+
+            </a>
+
+        </p>
+
+    </section>
+
+    <!--================ DATE & TIME ================-->
+
+    <section class="container">
+
+        <h2>Current Information</h2>
+
+        <p id="date"></p>
+
+        <p id="time"></p>
+
+        <button onclick="showDate()">
+
+            Show Today's Date
+
+        </button>
+
+    </section>
+
+    <!--================ FOOTER ================-->
+
+    <footer>
+
+        <p>
+
+            © <span id="year"></span>
+            South African Taxi Association (SATA)
+
+        </p>
+
+        <p>
+
+            Professional Taxi Driver Training • Road Safety • Community Service
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
+```
